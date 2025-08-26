@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <title>Fernandinho</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="p-5">
+        <nav class="container d-flex justify-content-between align-items-center">
+            <img src="img/logo.png" class="nav-img" loading="lazy" alt="Logo do site">
+            <ul class="nav mt-5">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#Galeria">Galeria</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+            <div id="acessibilidade" class="menu-acessibilidade">
+                <button id="botao-acessibilidade" class="btn btn-primary fw-bold rotacao-botao" aria-expanded="false">acessibilidade</button>
+                <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+                    <button id="aumentar-fonte" class="btn btn-primary fw-bold" aria-label="Aumentar o tamanho da fonte">A+</button>
+                    <button id="diminuir-fonte" class="btn btn-primary fw-bold" aria-label="Diminuir o tamanho da fonte">A-</button>
+                    <button id="alterna-contraste" class="btn btn-primary fw-bold" aria-label="Alternar o contraste de cores"><i class="bi bi-shadows"></i></button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <section id="inicio" class="my-5">
+            <div class="inicio-fundo d-flex justify-content-between align-items-center">
+                <div class="esquerda-conteudo">
+                    <h1 class="display-4 text-white fst-italic fw-bold">Conheça o ministério de Fernandinho</h1>
+                    <img src="img/ChatGPT Image 19 de ago. de 2025, 13_02_24.png" class="mb-3" width="500" height="200" alt="Fernandinho logo" loading="lazy">
+                    <a href="#fernandinho" class="btn btn-primary btn-lg botao-inicio fw-semibold">Ver mais</a>
+                </div>
+                <img src="img/cantor.png" alt="Imagem de Fernandinho ministrando em um show" title="Fernandinho ao vivo" class="img-fluid img-inicio">
+            </div>
+        </section>
+
+        <section id="fernandinho" class="my-5 pt-6 secao-tropicalia" tabindex="0" aria-label="Seção sobre Fernandinho">
+            <div class="container d-flex align-items-center">
+                <div class="col-4 d-flex justify-content-center">
+                    <img src="img/sorriso.png" class="rounded-pill" width="273" height="331" loading="lazy" alt="Fernandinho sorrindo">
+                </div>
+                <div class="col-5">
+                    <h2>Quem é Fernandinho?</h2>
+                    <p class="p-2">
+                        Fernandinho é um cantor, compositor e pastor brasileiro, conhecido por suas músicas de louvor e adoração no cenário gospel. Seu ministério musical começou nos anos 2000, e desde então ele se destacou com álbuns como "Faz Chover", "Abundante Chuva" e "Galileu". Suas canções são marcadas por letras profundas e mensagens de fé, esperança e entrega total a Deus.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" tabindex="0" aria-label="Seção de galeria de imagens de Fernandinho">
+            <h2 class="text-center pt-5">Galeria</h2>
+            <div class="container p-3 mt-3 fundo-galeria">
+                <div class="row justify-content-md-center">
+                    <div class="col-md-4">
+                        <img src="img/35043-fernandinho-banner-opus-1180x420-px-natal.png" class="img-fluid rounded-5" loading="lazy" alt="Fernandinho louvando ao vivo">
+                    </div>
+                    <div class="col-md-4">
+                        <img src="img/show2.png" class="img-fluid rounded-5" loading="lazy" alt="Ministração de Fernandinho em evento gospel">
+                    </div>
+                </div>
+                <div class="row mt-4 justify-content-md-center">
+                    <div class="col-md-4">
+                        <img src="img/familia.png" class="img-fluid rounded-5" loading="lazy" alt="Fernandinho com sua família">
+                    </div>
+                    <div class="col-md-4">
+                        <img src="img/fernandinho-agenda.png" class="img-fluid rounded-5" loading="lazy" alt="Fernandinho com banda no palco">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <div class="container p-5 d-flex justify-content-center">
+                <div class="col-md-8 col-lg-10 rounded-5 formulario">
+                    <h2 class="mb-3">Entre em contato</h2>
+                    <form>
+                        <div class="form-group mb-3">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1" placeholder="Digite seu nome completo">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" class="form-control rounded-3 mt-1" placeholder="Digite seu email">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4" placeholder="Escreva sua mensagem"></textarea>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar mensagem</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center p-3 fst-italic">
+        <p>Siga Fernandinho nas redes:</p>
+        <i class="bi bi-whatsapp"></i>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-youtube"></i>
+        <p class="mt-3">Site fictício sem fins comerciais. Inspirado por Fernandinho.</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
